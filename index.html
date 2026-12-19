@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaito Bergman resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Trust blue leads, calm safety green supports, white paper in both themes */
+:root{color-scheme:light dark;--bg:light-dark(#dde7ee,#0b1621);--paper:#fff;--ink:#14212c;--mute:#4f5e69;--blue:#163e66;--blue2:#225b8f;--green:#2a7660;--mint:#ecf5f0;--line:#d7e2e8;--jp:"Noto Sans JP","Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.5 Manrope,var(--jp);overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[lang=ja]{font-family:var(--jp);line-height:1.6}
+html[data-l=en] [lang=ja]:not(.keep),html[data-l=ja] [lang=en]:not(.keep){display:none}
+h1,h2,h3,p,ul{margin:0}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:16px 16px 0}
+.seg{display:inline-flex;background:var(--paper);border-radius:999px;padding:4px;box-shadow:0 1px 3px #0f2a4426}
+.seg button{font:700 15px/1 Manrope,var(--jp);border:0;background:none;color:var(--blue);min-height:44px;min-width:92px;padding:0 18px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
+.seg button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.bar p{font-size:13px;color:light-dark(#3d4d59,#a9bccb)}
+</style>
+<div class="bar">
+  <div class="seg" role="group" aria-label="Language / 言語">
+    <button id="b-en" class="keep" lang="en" aria-pressed="true">English</button>
+    <button id="b-ja" class="keep" lang="ja" aria-pressed="false">日本語</button>
+  </div>
+  <p><span lang="en">Switch the whole resume between English and Japanese.</span><span lang="ja">履歴書全体を英語と日本語で切り替えられます。</span></p>
+</div>
+
+<style>
+.sheet{max-width:880px;margin:16px auto 40px;background:var(--paper);box-shadow:0 10px 40px #0f2a4433;display:flex;flex-direction:column}
+.top{background:var(--blue);color:#fff;padding:34px 40px 26px}
+.top h1{font-size:clamp(32px,6vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.01em}
+.kana{display:block;font:500 15px/1.4 var(--jp);color:#c9def0;margin-top:6px}
+.tag{margin-top:12px;font-size:16px;font-weight:600;color:#bfe7d5}
+.nb{display:inline-block}
+.contact{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;padding:0;list-style:none;font-size:14px;color:#e6eef6}
+.contact a{text-decoration:none}
+</style>
+<main class="sheet">
+  <header class="top">
+    <h1>Kaito Bergman <span class="kana keep" lang="ja">カイト・バーグマン</span></h1>
+    <p class="tag"><span lang="en"><span class="nb">Bilingual in Japanese and English</span> · <span class="nb">B.S. in Information Technology, UCF</span></span><span lang="ja"><span class="nb">日英バイリンガル</span> ・ <span class="nb">セントラルフロリダ大学 情報技術学士</span></span></p>
+    <ul class="contact">
+      <li>+1 (321) 323-4814</li>
+      <li><a href="mailto:kaitobergman@gmail.com">kaitobergman@gmail.com</a></li>
+      <li><span lang="en">Florida, USA · Open to roles in Japan and the U.S.</span><span lang="ja">米国フロリダ州在住 ・ 日米両国での勤務を希望</span></li>
+    </ul>
+  </header>
+
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,270px);flex:1}
+.main{padding:28px 32px 28px 40px}
+.side{background:var(--mint);padding:28px 28px 28px 26px}
+section+section{margin-top:22px}
+h2{font-size:15px;font-weight:800;color:var(--blue);padding-bottom:6px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.side h2{color:var(--green);border-color:#cfe3d9}
+.lead{color:var(--ink)}
+.job+.job{margin-top:14px}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;align-items:baseline}
+h3{font-size:15px;font-weight:700;color:var(--ink)}
+time,.when{font-size:13px;font-weight:600;color:var(--green);white-space:nowrap}
+.org{font-size:14px;color:var(--blue2);font-weight:600}
+ul.pts{padding-left:18px;margin-top:4px}
+ul.pts li{margin-top:2px}
+ul.pts li::marker{color:var(--green)}
+@media(max-width:680px){.cols{grid-template-columns:minmax(0,1fr)}.top{padding:26px 20px 20px}.main{padding:22px 20px}.side{padding:22px 20px}body{font-size:15px}}
+</style>
+  <div class="cols">
+    <div class="main">
+      <section>
+        <h2><span lang="en">Profile</span><span lang="ja">プロフィール</span></h2>
+        <p class="lead" lang="en">Bilingual UCF graduate, native in Japanese and English. Taught English to 400+ students from across Japan, interpreted between Japanese staff and U.S. military personnel, and looked after guests in hospitality. Brings calm, clear communication across languages and cultures, backed by an IT degree.</p>
+        <p class="lead" lang="ja">日本語・英語ともにネイティブレベル。セントラルフロリダ大学で情報技術を専攻し卒業。日本全国から訪れた400名以上の生徒への英語指導、日本人スタッフと米軍関係者の間の通訳、ホスピタリティ業での接客を経験してきました。言語や文化の違いを越えて人と人をつなぐ、落ち着いた丁寧なコミュニケーションが強みです。</p>
+      </section>
+
+      <section>
+        <h2><span lang="en">Experience</span><span lang="ja">職歴</span></h2>
+
+        <article class="job">
+          <div class="jh"><h3><span lang="en">Bartender and BBQ host</span><span lang="ja">バーテンダー／BBQ担当</span></h3><time><span lang="en">Summer 2025</span><span lang="ja">2025年夏</span></time></div>
+          <p class="org"><span lang="en">Beach house, seasonal</span><span lang="ja">ビーチハウス（夏季）</span></p>
+          <ul class="pts">
+            <li><span lang="en">Ran booked barbecue appointments for guest groups.</span><span lang="ja">予約制バーベキューを担当し、グループのお客様に対応</span></li>
+            <li><span lang="en">Bartended for guests, mixing and serving drinks.</span><span lang="ja">バーテンダーとしてドリンクの調製・提供を担当</span></li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="jh"><h3><span lang="en">IT intern</span><span lang="ja">ITインターン</span></h3><time><span lang="en">Summer 2024</span><span lang="ja">2024年夏</span></time></div>
+          <p class="org"><span lang="en">U.S. Navy, Sasebo Naval Base, Japan</span><span lang="ja">米海軍佐世保基地（長崎県）</span></p>
+          <ul class="pts">
+            <li><span lang="en">Supported the Head of IT on an Azure cloud migration for DoDEA.</span><span lang="ja">IT部門責任者のもと、DoDEA（米国防総省教育局）のAzureクラウド移行を補佐</span></li>
+            <li><span lang="en">Helped with IT management on NIPRNet and network setup for Navy ships.</span><span lang="ja">NIPRNet上のIT管理および艦艇のネットワーク設定を補助</span></li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="jh"><h3><span lang="en">International English tutor</span><span lang="ja">国際英語講師</span></h3><time><span lang="en">Mar 2022 – Jun 2023</span><span lang="ja">2022年3月 – 2023年6月</span></time></div>
+          <p class="org"><span lang="en">English program at Huis Ten Bosch, Nagasaki, Japan</span><span lang="ja">ハウステンボス 英語学習プログラム（長崎県）</span></p>
+          <ul class="pts">
+            <li><span lang="en">Led English programs for 400+ students visiting from across Japan.</span><span lang="ja">日本全国から訪れた400名以上の生徒を対象に英語学習プログラムを担当</span></li>
+            <li><span lang="en">Built lesson plans for each proficiency level, mixing language practice with cultural exchange.</span><span lang="ja">習熟度別のレッスンプランを作成し、語学習得と異文化交流を促進</span></li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="jh"><h3><span lang="en">Lifeguard</span><span lang="ja">ライフガード</span></h3><time><span lang="en">Oct 2022 – May 2023</span><span lang="ja">2022年10月 – 2023年5月</span></time></div>
+          <p class="org"><span lang="en">U.S. naval base, Japan</span><span lang="ja">米海軍基地（日本）</span></p>
+          <ul class="pts">
+            <li><span lang="en">Supported Navy divers and service members during daily training.</span><span lang="ja">米海軍ダイバーおよび軍関係者の日々の訓練をサポート</span></li>
+            <li><span lang="en">Interpreted between Japanese staff and U.S. military personnel so work ran smoothly.</span><span lang="ja">日本人スタッフと米軍関係者の間で通訳を行い、円滑な業務運営に貢献</span></li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2><span lang="en">Leadership and volunteering</span><span lang="ja">リーダーシップ・ボランティア</span></h2>
+
+        <article class="job">
+          <div class="jh"><h3><span lang="en">Founder and leader, Sasebo Beach Cleanup</span><span lang="ja">佐世保ビーチクリーン 創設者・リーダー</span></h3><span class="when"><span lang="en">Sasebo, Japan</span><span lang="ja">長崎県佐世保市</span></span></div>
+          <ul class="pts">
+            <li><span lang="en">Organized and led 60 volunteers, removing 300+ bags of waste from local beaches.</span><span lang="ja">ボランティア60名を率い、地元の海岸から300袋以上のごみを回収</span></li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="jh"><h3><span lang="en">Tennis team captain</span><span lang="ja">テニス部 キャプテン</span></h3><span class="when"><span lang="en">E.J. King High School</span><span lang="ja">E.J.キング高等学校</span></span></div>
+          <ul class="pts">
+            <li><span lang="en">Captained the team to 6 championship wins.</span><span lang="ja">チームを6度の優勝に導く</span></li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="jh"><h3><span lang="en">Vice president, National Honor Society</span><span lang="ja">全米優等生協会（NHS）副会長</span></h3><span class="when"><span lang="en">E.J. King High School</span><span lang="ja">E.J.キング高等学校</span></span></div>
+          <ul class="pts">
+            <li><span lang="en">Recognized for leadership in academics and community service.</span><span lang="ja">学業と地域奉仕におけるリーダーシップが評価される</span></li>
+          </ul>
+        </article>
+      </section>
+    </div>
+
+<style>
+.edu+.edu{margin-top:12px}
+.edu h3{font-size:14.5px}
+.edu p{font-size:14px;color:var(--mute)}
+.gpa{display:inline-block;margin-top:6px;background:var(--paper);color:var(--green);font-weight:700;font-size:13.5px;padding:3px 10px;border-radius:999px;border:1px solid #cfe3d9}
+.list{list-style:none;padding:0}
+.list li{padding:5px 0;border-bottom:1px solid #d9e9e0;font-size:14px}
+.list li:last-child{border-bottom:0}
+.list b{font-weight:700;color:var(--ink)}
+.list small{display:block;font-size:13px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0}
+.chips li{background:var(--paper);border:1px solid #cfe3d9;border-radius:6px;padding:3px 9px;font-size:13px;font-weight:600;color:var(--blue)}
+</style>
+    <aside class="side">
+      <section>
+        <h2><span lang="en">Education</span><span lang="ja">学歴</span></h2>
+        <div class="edu">
+          <h3><span lang="en">University of Central Florida</span><span lang="ja">セントラルフロリダ大学</span></h3>
+          <p><span lang="en">B.S. in Information Technology</span><span lang="ja">情報技術 理学士（B.S.）</span></p>
+          <p><span lang="en">Graduated Dec 2026</span><span lang="ja">2026年12月 卒業</span></p>
+          <span class="gpa">GPA 3.6</span>
+        </div>
+        <div class="edu">
+          <h3><span lang="en">Seminole State College</span><span lang="ja">セミノール・ステート・カレッジ</span></h3>
+          <p><span lang="en">Associate of Science</span><span lang="ja">準学士（Associate of Science）</span></p>
+          <p><span lang="en">Aug 2022 – May 2023</span><span lang="ja">2022年8月 – 2023年5月</span></p>
+        </div>
+      </section>
+
+      <section>
+        <h2><span lang="en">Languages</span><span lang="ja">語学</span></h2>
+        <ul class="list">
+          <li><b><span lang="en">Japanese</span><span lang="ja">日本語</span></b> <small><span lang="en">Native</span><span lang="ja">ネイティブ</span></small></li>
+          <li><b><span lang="en">English</span><span lang="ja">英語</span></b> <small><span lang="en">Native</span><span lang="ja">ネイティブ</span></small></li>
+          <li><b><span lang="en">Interpreting and translation</span><span lang="ja">通訳・翻訳</span></b> <small><span lang="en">Japanese ⇄ English</span><span lang="ja">日本語 ⇄ 英語</span></small></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span lang="en">Strengths</span><span lang="ja">強み</span></h2>
+        <ul class="list">
+          <li><span lang="en">Guest service and hospitality</span><span lang="ja">接客・ホスピタリティ</span></li>
+          <li><span lang="en">Teaching and coaching</span><span lang="ja">指導・コーチング</span></li>
+          <li><span lang="en">Team leadership</span><span lang="ja">チームリーダーシップ</span></li>
+          <li><span lang="en">Cross-cultural communication</span><span lang="ja">異文化コミュニケーション</span></li>
+          <li><span lang="en">Project planning</span><span lang="ja">プロジェクト計画</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span lang="en">Tools and tech</span><span lang="ja">ツール・技術</span></h2>
+        <ul class="chips">
+          <li>Microsoft 365</li><li>Excel</li><li>Trello</li><li>Power Automate</li><li>Python</li><li>Java</li><li>C</li><li>SQL</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<style>
+@media print{
+  body{background:#fff;font-size:13.5px}
+  .bar{display:none}
+  .sheet{max-width:none;margin:0;box-shadow:none;min-height:100vh}
+  body{line-height:1.42}[lang=ja]{line-height:1.5}
+  .cols{grid-template-columns:minmax(0,1fr) minmax(0,250px)}
+  .top{padding:24px 36px 18px}.tag{margin-top:8px}.contact{margin-top:10px}
+  .main{padding:18px 26px 14px 36px}
+  .side{padding:18px 22px 14px 22px}
+  section+section{margin-top:14px}
+  h2{margin-bottom:8px;padding-bottom:4px}
+  .job+.job{margin-top:9px}.edu+.edu{margin-top:9px}
+  .list li{padding:3px 0}
+}
+</style>
+
+<script>
+{
+  const root = document.documentElement;
+  const btn = { en: document.getElementById('b-en'), ja: document.getElementById('b-ja') };
+  const set = (l, save) => {
+    if (l !== 'en' && l !== 'ja') l = 'en';
+    root.dataset.l = l;
+    root.lang = l;
+    btn.en.setAttribute('aria-pressed', l === 'en');
+    btn.ja.setAttribute('aria-pressed', l === 'ja');
+    if (save) {
+      try { localStorage.setItem('resume-lang', l); } catch (e) {}
+      try { history.replaceState(null, '', '#' + l); } catch (e) {}
+    }
+  };
+  let start = location.hash.slice(1);
+  if (start !== 'en' && start !== 'ja') {
+    try { start = localStorage.getItem('resume-lang') || 'en'; } catch (e) { start = 'en'; }
+  }
+  set(start, false);
+  btn.en.addEventListener('click', () => set('en', true));
+  btn.ja.addEventListener('click', () => set('ja', true));
+  addEventListener('hashchange', () => set(location.hash.slice(1), false));
+}
+</script>
+</body>
+</html>
