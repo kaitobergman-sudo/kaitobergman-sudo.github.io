@@ -24,7 +24,9 @@ a{color:inherit}
 
 <style>
 .sheet{max-width:880px;margin:24px auto 40px;background:var(--paper);box-shadow:0 10px 40px #0f2a4433;display:flex;flex-direction:column}
-.top{position:relative;background:var(--blue);color:#fff;padding:34px 40px 26px}
+.top{position:relative;display:flex;align-items:center;gap:26px;background:var(--blue);color:#fff;padding:34px 40px 26px}
+.photo{flex:none;width:108px;height:144px;object-fit:cover;border:3px solid #fff;border-radius:6px;background:#c9d3dc}
+.id{flex:1}
 .lang{position:absolute;top:8px;right:10px;display:flex}
 .lang button{min-height:44px;padding:0 3px;border:0;background:none;cursor:pointer;font:700 12.5px/1 Manrope,var(--jp);color:#c9def0}
 .lang button span{display:block;padding:6px 10px;border-radius:999px;border:1px solid #ffffff40}
@@ -40,6 +42,8 @@ a{color:inherit}
 <main class="sheet">
   <header class="top">
     <div class="lang" role="group" aria-label="Language / 言語"><button id="b-en" class="keep" lang="en" aria-pressed="true"><span>EN</span></button><button id="b-ja" class="keep" lang="ja" aria-pressed="false"><span>日本語</span></button></div>
+    <img class="photo" lang="ja" src="photo.jpg" alt="カイト・バーグマンの証明写真" width="108" height="144">
+    <div class="id">
     <h1>Kaito Bergman <span class="kana keep" lang="ja">カイト・バーグマン</span></h1>
     <p class="tag"><span lang="en"><span class="nb">Bilingual in Japanese and English</span> · <span class="nb">B.S. in Information Technology, UCF</span></span><span lang="ja"><span class="nb">日英バイリンガル</span> ・ <span class="nb">セントラルフロリダ大学 情報技術学士</span></span></p>
     <ul class="contact">
@@ -47,6 +51,7 @@ a{color:inherit}
       <li><a href="mailto:kaitobergman@gmail.com">kaitobergman@gmail.com</a></li>
       <li><span lang="en">Florida, USA · Open to roles in Japan and the U.S.</span><span lang="ja">米国フロリダ州在住 ・ 日米両国での勤務を希望</span></li>
     </ul>
+    </div>
   </header>
 
 <style>
@@ -65,7 +70,7 @@ time,.when{font-size:13px;font-weight:600;color:var(--green);white-space:nowrap}
 ul.pts{padding-left:18px;margin-top:4px}
 ul.pts li{margin-top:2px}
 ul.pts li::marker{color:var(--green)}
-@media(max-width:680px){.lang{position:static;justify-content:flex-end;margin:-22px -12px 0 0}.cols{grid-template-columns:minmax(0,1fr)}.top{padding:26px 20px 20px}.main{padding:22px 20px}.side{padding:22px 20px}body{font-size:15px}}
+@media(max-width:680px){.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;align-items:center}.id{display:contents}.lang{position:static;grid-column:1/-1;justify-content:flex-end;margin:-22px -12px 6px 0}.photo{width:84px;height:112px}.top h1{grid-column:2}html[data-l=en] .top h1{grid-column:1/-1}.tag,.contact{grid-column:1/-1}.cols{grid-template-columns:minmax(0,1fr)}.top{padding:26px 20px 20px}.main{padding:22px 20px}.side{padding:22px 20px}body{font-size:15px}}
 </style>
   <div class="cols">
     <div class="main">
