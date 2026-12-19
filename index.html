@@ -23,24 +23,13 @@ a{color:inherit}
 <body>
 
 <style>
-.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:16px 16px 0}
-.seg{display:inline-flex;background:var(--paper);border-radius:999px;padding:4px;box-shadow:0 1px 3px #0f2a4426}
-.seg button{font:700 15px/1 Manrope,var(--jp);border:0;background:none;color:var(--blue);min-height:44px;min-width:92px;padding:0 18px;border-radius:999px;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
-.seg button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
-.bar p{font-size:13px;color:light-dark(#3d4d59,#a9bccb)}
-</style>
-<div class="bar">
-  <div class="seg" role="group" aria-label="Language / 言語">
-    <button id="b-en" class="keep" lang="en" aria-pressed="true">English</button>
-    <button id="b-ja" class="keep" lang="ja" aria-pressed="false">日本語</button>
-  </div>
-  <p><span lang="en">Switch the whole resume between English and Japanese.</span><span lang="ja">履歴書全体を英語と日本語で切り替えられます。</span></p>
-</div>
-
-<style>
-.sheet{max-width:880px;margin:16px auto 40px;background:var(--paper);box-shadow:0 10px 40px #0f2a4433;display:flex;flex-direction:column}
-.top{background:var(--blue);color:#fff;padding:34px 40px 26px}
+.sheet{max-width:880px;margin:24px auto 40px;background:var(--paper);box-shadow:0 10px 40px #0f2a4433;display:flex;flex-direction:column}
+.top{position:relative;background:var(--blue);color:#fff;padding:34px 40px 26px}
+.lang{position:absolute;top:8px;right:10px;display:flex}
+.lang button{min-height:44px;padding:0 3px;border:0;background:none;cursor:pointer;font:700 12.5px/1 Manrope,var(--jp);color:#c9def0}
+.lang button span{display:block;padding:6px 10px;border-radius:999px;border:1px solid #ffffff40}
+.lang button[aria-pressed=true] span{background:#fff;color:var(--blue);border-color:#fff}
+.lang button:focus-visible{outline:none}.lang button:focus-visible span{outline:2px solid #bfe7d5;outline-offset:2px}
 .top h1{font-size:clamp(32px,6vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.01em}
 .kana{display:block;font:500 15px/1.4 var(--jp);color:#c9def0;margin-top:6px}
 .tag{margin-top:12px;font-size:16px;font-weight:600;color:#bfe7d5}
@@ -50,6 +39,7 @@ a{color:inherit}
 </style>
 <main class="sheet">
   <header class="top">
+    <div class="lang" role="group" aria-label="Language / 言語"><button id="b-en" class="keep" lang="en" aria-pressed="true"><span>EN</span></button><button id="b-ja" class="keep" lang="ja" aria-pressed="false"><span>日本語</span></button></div>
     <h1>Kaito Bergman <span class="kana keep" lang="ja">カイト・バーグマン</span></h1>
     <p class="tag"><span lang="en"><span class="nb">Bilingual in Japanese and English</span> · <span class="nb">B.S. in Information Technology, UCF</span></span><span lang="ja"><span class="nb">日英バイリンガル</span> ・ <span class="nb">セントラルフロリダ大学 情報技術学士</span></span></p>
     <ul class="contact">
@@ -75,7 +65,7 @@ time,.when{font-size:13px;font-weight:600;color:var(--green);white-space:nowrap}
 ul.pts{padding-left:18px;margin-top:4px}
 ul.pts li{margin-top:2px}
 ul.pts li::marker{color:var(--green)}
-@media(max-width:680px){.cols{grid-template-columns:minmax(0,1fr)}.top{padding:26px 20px 20px}.main{padding:22px 20px}.side{padding:22px 20px}body{font-size:15px}}
+@media(max-width:680px){.lang{position:static;justify-content:flex-end;margin:-22px -12px 0 0}.cols{grid-template-columns:minmax(0,1fr)}.top{padding:26px 20px 20px}.main{padding:22px 20px}.side{padding:22px 20px}body{font-size:15px}}
 </style>
   <div class="cols">
     <div class="main">
@@ -138,7 +128,7 @@ ul.pts li::marker{color:var(--green)}
         <article class="job">
           <div class="jh"><h3><span lang="en">Tennis team captain</span><span lang="ja">テニス部 キャプテン</span></h3><span class="when"><span lang="en">E.J. King High School</span><span lang="ja">E.J.キング高等学校</span></span></div>
           <ul class="pts">
-            <li><span lang="en">Captained the team to 6 championship wins.</span><span lang="ja">チームを6度の優勝に導く</span></li>
+            <li><span lang="en">Captained the team to 3 championship wins.</span><span lang="ja">チームを3度の優勝に導く</span></li>
           </ul>
         </article>
 
@@ -213,7 +203,7 @@ ul.pts li::marker{color:var(--green)}
 <style>
 @media print{
   body{background:#fff;font-size:13.5px}
-  .bar{display:none}
+  .lang{display:none}
   .sheet{max-width:none;margin:0;box-shadow:none;min-height:100vh}
   body{line-height:1.42}[lang=ja]{line-height:1.5}
   .cols{grid-template-columns:minmax(0,1fr) minmax(0,250px)}
